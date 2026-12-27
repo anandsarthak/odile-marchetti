@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Odile Marchetti</title>
+<meta name="claude:search" content="Portfolio website for a fictional fashion designer, staged like a runway show. Visitors scroll from an invitation into a dark runway of eight looks, then backstage to the atelier, three collections, a studio page and a contact form. Black-and-white photography, large Bodoni lettering and one red basting thread that sews itself down the page. A concept fashion portfolio and lookbook.">
+<meta name="description" content="Odile Marchetti, fashion designer, Paris and Milan. Collections, atelier and commissions. A concept site.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="Odile Marchetti">
+<meta property="og:description" content="Fashion designer, Paris and Milan. Filo, Autumn/Winter 27.">
+<meta property="og:image" content="https://anandsarthak.github.io/odile-marchetti/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/bodoni.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="is-home at-top">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="bar" id="bar">
+  <a class="mark" href="#top">Odile Marchetti</a>
+  <nav aria-label="Main">
+    <a href="#collections">Collections</a>
+    <a href="#studio">Studio</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+  <div id="home">
+    <div class="sewn" id="first-half">
+      <section class="opening">
+        <h1 tabindex="-1"><span>Odile</span> <span id="surname">Marchetti</span></h1>
+        <a class="opening-image" href="#filo-1" aria-label="Look 1, pleated coat">
+          <img src="img/opening-m.webp" srcset="img/opening-s.webp 720w, img/opening-m.webp 1200w, img/opening.webp 1960w" sizes="(max-width: 900px) 100vw, 46vw" width="1960" height="2450" fetchpriority="high" alt="Silver coat of stacked, fanned pleats, lit from one side against black">
+        </a>
+        <p class="opening-line"><a href="#filo">Filo, Autumn/Winter 27</a></p>
+      </section>
+      <section class="notes" id="notes">
+        <h2>Show notes</h2>
+        <p id="notes-text"></p>
+      </section>
+    </div>
+
+    <section class="runway" id="runway" aria-label="Filo, Autumn/Winter 27, eight looks">
+      <div class="stage">
+        <div class="wing" aria-hidden="true">
+          <p class="now"><span id="now-number">1</span></p>
+          <p class="now-words"><b id="now-garment"></b><br><span id="now-fabric"></span></p>
+        </div>
+        <div class="walk" id="walk">
+          <ol class="track" id="track"></ol>
+        </div>
+        <div class="walk-buttons">
+          <button type="button" id="walk-prev">Previous look</button>
+          <button type="button" id="walk-next">Next look</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="sewn" id="second-half">
+      <section class="atelier" id="atelier">
+        <h2>Atelier</h2>
+        <figure class="sketch">
+          <img src="img/atelier-sketch.webp" srcset="img/atelier-sketch-m.webp 600w, img/atelier-sketch.webp 1342w" sizes="(max-width: 900px) 90vw, 48vw" width="1342" height="896" loading="lazy" alt="A hand holding up a pencil sketch of a gown">
+          <figcaption>Drawn in twenty minutes, on the train to Milan.</figcaption>
+        </figure>
+        <figure class="toile">
+          <img src="img/atelier-toile.webp" srcset="img/atelier-toile-m.webp 600w, img/atelier-toile.webp 894w" sizes="(max-width: 900px) 70vw, 32vw" width="894" height="1345" loading="lazy" alt="A strapless bodice and skirt fitted on a dress form by a window">
+          <figcaption>The fourth one. The first three had the wrong neckline.</figcaption>
+        </figure>
+        <figure class="gown">
+          <a href="#filo-4"><img src="img/atelier-gown.webp" srcset="img/atelier-gown-m.webp 600w, img/atelier-gown.webp 863w" sizes="(max-width: 900px) 90vw, 46vw" width="863" height="1400" loading="lazy" alt="The finished strapless satin gown, its skirt lifted in both hands"></a>
+          <figcaption>Duchesse satin, sewn by hand in thirty-one hours.</figcaption>
+        </figure>
+      </section>
+
+      <section class="collections" id="collections">
+        <h2>Collections</h2>
+        <ul id="collection-list"></ul>
+        <div class="preview" id="preview" aria-hidden="true"></div>
+      </section>
+
+      <section class="curtain" id="contact">
+        <h2>Write to the studio</h2>
+        <p>Commissions for spring open in January.</p>
+        <p class="address"><a id="address" href="mailto:studio@odilemarchetti.example">studio@odilemarchetti.example</a></p>
+      </section>
+    </div>
+  </div>
+
+  <div id="view" hidden></div>
+</main>
+
+<footer class="foot">
+  <p>Concept site for a fictional designer.</p>
+  <details>
+    <summary>Photo credits</summary>
+    <p>Photos from Unsplash, shown in black and white. The garments are the work of the people who made them.</p>
+    <p id="credits"></p>
+  </details>
+</footer>
+
+<script src="content.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
